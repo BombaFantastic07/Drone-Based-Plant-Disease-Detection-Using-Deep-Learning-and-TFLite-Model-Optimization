@@ -1,0 +1,14 @@
+# Plant disease detection notebook - Python 3.10 to 3.13, Windows / macOS / Linux
+tensorflow==2.20.0
+kagglehub
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+opencv-python
+Pillow
+psutil
+tabulate
+ipykernel
+ipywidgets

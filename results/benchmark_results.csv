@@ -1,0 +1,2 @@
+Mean latency (ms),Median latency (ms),p95 latency (ms),FPS (single),FPS (batch-16),Peak GPU mem (MB)
+127.63234500009276,125.69089999851712,147.4764350017722,7.835004520204289,84.01201476839447,
